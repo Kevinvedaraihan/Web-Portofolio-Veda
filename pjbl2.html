@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEB PORTOFOLIO</title>
+    <link rel="stylesheet" href="pjbl2.css">
+</head>
+<body>
+    <header>
+        <h1>PORTOFOLIO</h1>
+     <nav>
+        <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#profil">Profil Saya</a></li>
+            <li><a href="#proyek">Proyek</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+            <li><a href="#form-section">Formulir</a></li>
+        </ul>
+     </nav>
+    </header>
+
+    <section id="beranda" class="hero">
+
+    <div class="hero-text">
+        <h3>Halo Semuanya! Saya</h3>
+        <h1>Kevin Veda Raihan</h1>
+        <p>Saya adalah siswa PPLG di SMK Negeri 1 Purbalingga</p>
+
+        <a href="#kontak" class="btn">Hubungi Saya</a>
+    </div>
+
+    <div class="hero-img">
+        <img src="gua.jpeg">
+    </div>
+
+</section>
+
+    <section id="profil">
+        <div class="profil-box">
+            <h1>Tentang Saya</h1>
+            <h3>Nama saya adalah Kevin Veda Raihan, saya lahir di Bayumas yang saat ini melanjutkan pendidikan di Purbalingga.</h3>
+
+            <h2>Pendidikan Saya</h1>
+            <h3>Saya bersekolah di SMK Negeri 1 Purbalingga, mengambil Jurusan Pengembangan Perangkat Lunak dan Gim. Di sini saya bukan hanya belajar tentang coding, tetapi saya belajar banyak tentang bahasa pemrograman, algoritma, dan masih banyak lagi.</h3>
+        </div>
+    </section>
+
+    <section id="proyek">
+            <h1>Proyek Saya</h1>
+            <h4>Saya mempelajari banyak hal dari jurusan ini, dan proyek-proyek yang sudah saya kerjakan antara lain.</h4>
+        
+    <div class="card-container">
+        <div class="card">
+            <h1>Pemrograman Web</h1>
+            <h2>Pembuatan Website Wisata Nusantara Menggunakan HTML dan CSS</h2>
+            <img src="web.png">
+        </div>
+        <div class="card">
+            <h1>Pemrograman Dasar</h1>
+            <h2>Pembuatan Website Menghitung Geometri Menggunakan Streamlit</h2>
+            <img src="pemdas.png">
+        </div>
+        <div class="card">
+            <h1>Desain Grafis</h1>
+            <h2>Pembuatan Video tentang "Pengenalan Jurusan PPLG/RPL"</h2>
+            <img src="degraf.jpeg">
+        </div>
+    </div>    
+    </section>
+
+    <section id="kontak">
+    <div class="kontak-box">
+        <h1>Kontak Personal</h1>
+        <h4>📍Alamat: Tambaksari Kidul, Kec. Kembaran, Kab. Banyumas</h4>
+        <h4>📞No. Handphone: +62 858-0310-1180</h4>
+        <h4>✉️Email: kevinvedaraihan2010@Gmail.com</h4>
+    </div>
+    </section>
+
+    <section id="form-section" class="form-section">
+        <form id="formDaftar" class="form-box">
+            <h1>Form Data Diri</h1>
+
+                <div>
+                    <label for="nama-lengkap">Nama Lengkap : </label> <br>
+                    <input id="nama-depan" name="nama_depan" placeholder="Nama Depan">
+                </div>
+
+
+                <div>
+                    <label for="story">Alamat : </label> <br>
+                    <textarea id="story" name="story" rows="5" cols="33"></textarea>
+                </div>
+
+                <div>
+                    <label for="tempat-lahir">Tempat Lahir : </label> <br>
+                    <input id="tempat-lahir" name="tempat_lahir" placeholder="Tempat Lahir">
+                </div>
+
+                <div>
+                    <label>Tanggal Lahir : </label> <br>
+                    <input type="date" name="tgl_lahir">
+                </div>
+
+                <div>
+                    <label for="tel">No. Telepon : </label> <br>
+                    <input 
+                        type="tel" 
+                        id="tel" 
+                        name="tel" 
+                        placeholder="No. Telepon"
+                        pattern="[0-9]+"
+                        oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+                    >
+                </div>
+
+                <div>
+                    <label for="email">Email : </label> <br>
+                    <input type="email" id="email" name="email" placeholder="Email">
+                </div>
+
+                <div>
+                    <label for="password">Password : </label> <br>
+                    <input type="password" id="password" name="password" placeholder="Password">
+                </div>
+
+                <label for="jenis_kelamin">Jenis Kelamin : </label> <br>
+                <div class="radio-group">
+                    <label><input type="radio" id="jenis_kelamin" name="jk"> Laki-laki</label>
+                    <label><input type="radio" id="jenis_kelamin" name="jk"> Perempuan</label>
+                </div>
+
+                <label for="agama">Agama : </label> <br>
+                <select name="agama" id="agama">
+                    <option value="islam">Islam</option>
+                    <option value="kristen">Kristen</option>
+                    <option value="katolik">Katolik</option>
+                    <option value="hindu">Hindu</option>
+                    <option value="budha">Budha</option>
+                    <option value="khonghucu">Khonghucu</option>
+                </select>
+
+            <div>
+                <label>Hobi :</label>
+
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="hobi"> Membaca</label>
+                    <label><input type="checkbox" name="hobi"> Olahraga</label>
+                    <label><input type="checkbox" name="hobi"> Gaming</label>
+                </div>
+            </div>
+
+            
+                <button type="submit">KIRIM</button>
+            
+        </form>
+
+        <div id="hasil"></div>
+    </section>
+                
+     <footer>
+        &copy; 2026 Kevin Portofolio
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
